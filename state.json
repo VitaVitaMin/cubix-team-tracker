@@ -887,6 +887,14 @@
     "server_id": "36",
     "server_name": "Pixelmon 1.16.5 #1"
   },
+  "100086_36": {
+    "id": "100086",
+    "name": "Flowtiess",
+    "group": 100,
+    "group_name": "Хелпер",
+    "server_id": "36",
+    "server_name": "Pixelmon 1.16.5 #1"
+  },
   "98065_36": {
     "id": "98065",
     "name": "Rim_Chin",
@@ -1036,6 +1044,14 @@
     "name": "MDefe",
     "group": 102,
     "group_name": "Модератор",
+    "server_id": "41",
+    "server_name": "IceAndFire #1"
+  },
+  "100091_41": {
+    "id": "100091",
+    "name": "lpen",
+    "group": 101,
+    "group_name": "Младший модер",
     "server_id": "41",
     "server_name": "IceAndFire #1"
   },
@@ -1231,14 +1247,6 @@
     "server_id": "44",
     "server_name": "Create #1"
   },
-  "99655_44": {
-    "id": "99655",
-    "name": "Xaku",
-    "group": 100,
-    "group_name": "Хелпер",
-    "server_id": "44",
-    "server_name": "Create #1"
-  },
   "98425_44": {
     "id": "98425",
     "name": "plodojorka",
@@ -1378,8 +1386,8 @@
   "98964_100": {
     "id": "98964",
     "name": "ma6R6viN",
-    "group": 101,
-    "group_name": "Младший модер",
+    "group": 102,
+    "group_name": "Модератор",
     "server_id": "100",
     "server_name": "HiTech-Mobile #1"
   },

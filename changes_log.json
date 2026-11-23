@@ -1,5 +1,41 @@
 [
   {
+    "timestamp": "2026-11-23 14:25:33",
+    "player": "Flowtiess",
+    "badge_type": "added",
+    "old_server": null,
+    "new_server": "Pixelmon 1.16.5 #1",
+    "old_group_name": null,
+    "new_group_name": "Хелпер"
+  },
+  {
+    "timestamp": "2026-11-23 14:25:33",
+    "player": "lpen",
+    "badge_type": "added",
+    "old_server": null,
+    "new_server": "IceAndFire #1",
+    "old_group_name": null,
+    "new_group_name": "Младший модер"
+  },
+  {
+    "timestamp": "2026-11-23 14:25:33",
+    "player": "Xaku",
+    "badge_type": "removed",
+    "old_server": "Create #1",
+    "new_server": null,
+    "old_group_name": "Хелпер",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-11-23 14:25:33",
+    "player": "ma6R6viN",
+    "badge_type": "promoted",
+    "old_server": "HiTech-Mobile #1",
+    "new_server": "HiTech-Mobile #1",
+    "old_group_name": "Младший модер",
+    "new_group_name": "Модератор"
+  },
+  {
     "timestamp": "2026-11-20 01:09:58",
     "player": "amirka_xxl",
     "badge_type": "removed",
