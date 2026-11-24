@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-11-24 01:50:56",
+    "player": "MDefe",
+    "badge_type": "removed",
+    "old_server": "IceAndFire #1",
+    "new_server": null,
+    "old_group_name": "Модератор",
+    "new_group_name": null
+  },
+  {
     "timestamp": "2026-11-23 14:25:33",
     "player": "Flowtiess",
     "badge_type": "added",
