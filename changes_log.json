@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-11-30 09:43:37",
+    "player": "SuperLoca",
+    "badge_type": "removed",
+    "old_server": "OneBlock #1",
+    "new_server": null,
+    "old_group_name": "Младший модер",
+    "new_group_name": null
+  },
+  {
     "timestamp": "2026-11-26 08:49:11",
     "player": "SoLoZeeK",
     "badge_type": "promoted",
