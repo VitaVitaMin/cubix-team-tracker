@@ -423,17 +423,17 @@
     "server_id": "5",
     "server_name": "MagicRPG #1"
   },
-  "99389_5": {
-    "id": "99389",
-    "name": "Covspot",
-    "group": 101,
-    "group_name": "Младший модер",
-    "server_id": "5",
-    "server_name": "MagicRPG #1"
-  },
   "99390_5": {
     "id": "99390",
     "name": "Panda_H",
+    "group": 102,
+    "group_name": "Модератор",
+    "server_id": "5",
+    "server_name": "MagicRPG #1"
+  },
+  "99389_5": {
+    "id": "99389",
+    "name": "Covspot",
     "group": 101,
     "group_name": "Младший модер",
     "server_id": "5",
@@ -583,6 +583,14 @@
     "server_id": "7",
     "server_name": "Industrial #1"
   },
+  "100202_7": {
+    "id": "100202",
+    "name": "Kupysha17",
+    "group": 105,
+    "group_name": "Администратор",
+    "server_id": "7",
+    "server_name": "Industrial #1"
+  },
   "76419_7": {
     "id": "76419",
     "name": "Gentlyfast0o1",
@@ -714,14 +722,6 @@
   "97031_21": {
     "id": "97031",
     "name": "OG_Sashka",
-    "group": 105,
-    "group_name": "Администратор",
-    "server_id": "21",
-    "server_name": "OneBlock #1"
-  },
-  "97546_21": {
-    "id": "97546",
-    "name": "SanZah",
     "group": 105,
     "group_name": "Администратор",
     "server_id": "21",
@@ -1498,14 +1498,6 @@
   "96374_105": {
     "id": "96374",
     "name": "coteso",
-    "group": 105,
-    "group_name": "Администратор",
-    "server_id": "105",
-    "server_name": "OneBlock-Mobile #1"
-  },
-  "99206_105": {
-    "id": "99206",
-    "name": "SanZah",
     "group": 105,
     "group_name": "Администратор",
     "server_id": "105",
