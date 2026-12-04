@@ -423,19 +423,19 @@
     "server_id": "5",
     "server_name": "MagicRPG #1"
   },
-  "99390_5": {
-    "id": "99390",
-    "name": "Panda_H",
+  "99389_5": {
+    "id": "99389",
+    "name": "Covspot",
     "group": 102,
     "group_name": "Модератор",
     "server_id": "5",
     "server_name": "MagicRPG #1"
   },
-  "99389_5": {
-    "id": "99389",
-    "name": "Covspot",
-    "group": 101,
-    "group_name": "Младший модер",
+  "99390_5": {
+    "id": "99390",
+    "name": "Panda_H",
+    "group": 102,
+    "group_name": "Модератор",
     "server_id": "5",
     "server_name": "MagicRPG #1"
   },

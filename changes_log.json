@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-04 17:51:30",
+    "player": "Covspot",
+    "badge_type": "promoted",
+    "old_server": "MagicRPG #1",
+    "new_server": "MagicRPG #1",
+    "old_group_name": "Младший модер",
+    "new_group_name": "Модератор"
+  },
+  {
     "timestamp": "2026-12-04 08:31:04",
     "player": "Ramon1999",
     "badge_type": "added",
