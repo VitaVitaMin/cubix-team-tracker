@@ -479,17 +479,17 @@
     "server_id": "6",
     "server_name": "Galaxy #1"
   },
-  "93604_6": {
-    "id": "93604",
-    "name": "TechnoLogister",
+  "100213_6": {
+    "id": "100213",
+    "name": "Ramon1999",
     "group": 106,
     "group_name": "Старший администратор",
     "server_id": "6",
     "server_name": "Galaxy #1"
   },
-  "93652_6": {
-    "id": "93652",
-    "name": "Ramon1999",
+  "93604_6": {
+    "id": "93604",
+    "name": "TechnoLogister",
     "group": 106,
     "group_name": "Старший администратор",
     "server_id": "6",
@@ -1215,8 +1215,8 @@
     "server_id": "44",
     "server_name": "Create #1"
   },
-  "98477_44": {
-    "id": "98477",
+  "100212_44": {
+    "id": "100212",
     "name": "_Sora",
     "group": 105,
     "group_name": "Администратор",
@@ -1226,8 +1226,8 @@
   "98714_44": {
     "id": "98714",
     "name": "Matrix_Create",
-    "group": 102,
-    "group_name": "Модератор",
+    "group": 103,
+    "group_name": "Старший модератор",
     "server_id": "44",
     "server_name": "Create #1"
   },
