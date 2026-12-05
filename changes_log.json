@@ -1,5 +1,41 @@
 [
   {
+    "timestamp": "2026-12-05 23:57:21",
+    "player": "KILL_DOMER",
+    "badge_type": "removed",
+    "old_server": "OceanBlock #1",
+    "new_server": null,
+    "old_group_name": "Хелпер",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-05 23:57:21",
+    "player": "Useless_uwu",
+    "badge_type": "promoted",
+    "old_server": "OceanBlock #1",
+    "new_server": "OceanBlock #1",
+    "old_group_name": "Хелпер",
+    "new_group_name": "Младший модер"
+  },
+  {
+    "timestamp": "2026-12-05 23:57:21",
+    "player": "ClissDoor",
+    "badge_type": "promoted",
+    "old_server": "OceanBlock #1",
+    "new_server": "OceanBlock #1",
+    "old_group_name": "Хелпер",
+    "new_group_name": "Младший модер"
+  },
+  {
+    "timestamp": "2026-12-05 23:57:21",
+    "player": "_ZiGmOn_",
+    "badge_type": "promoted",
+    "old_server": "OceanBlock #1",
+    "new_server": "OceanBlock #1",
+    "old_group_name": "Модератор",
+    "new_group_name": "Администратор"
+  },
+  {
     "timestamp": "2026-12-04 17:51:30",
     "player": "Covspot",
     "badge_type": "promoted",

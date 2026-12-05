@@ -1071,19 +1071,19 @@
     "server_id": "42",
     "server_name": "OceanBlock #1"
   },
-  "92925_42": {
-    "id": "92925",
-    "name": "GALKINLOL",
+  "98105_42": {
+    "id": "98105",
+    "name": "_ZiGmOn_",
     "group": 105,
     "group_name": "Администратор",
     "server_id": "42",
     "server_name": "OceanBlock #1"
   },
-  "98105_42": {
-    "id": "98105",
-    "name": "_ZiGmOn_",
-    "group": 102,
-    "group_name": "Модератор",
+  "92925_42": {
+    "id": "92925",
+    "name": "GALKINLOL",
+    "group": 105,
+    "group_name": "Администратор",
     "server_id": "42",
     "server_name": "OceanBlock #1"
   },
@@ -1098,24 +1098,16 @@
   "99878_42": {
     "id": "99878",
     "name": "ClissDoor",
-    "group": 100,
-    "group_name": "Хелпер",
+    "group": 101,
+    "group_name": "Младший модер",
     "server_id": "42",
     "server_name": "OceanBlock #1"
   },
   "99879_42": {
     "id": "99879",
     "name": "Useless_uwu",
-    "group": 100,
-    "group_name": "Хелпер",
-    "server_id": "42",
-    "server_name": "OceanBlock #1"
-  },
-  "99880_42": {
-    "id": "99880",
-    "name": "KILL_DOMER",
-    "group": 100,
-    "group_name": "Хелпер",
+    "group": 101,
+    "group_name": "Младший модер",
     "server_id": "42",
     "server_name": "OceanBlock #1"
   },
