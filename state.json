@@ -327,14 +327,6 @@
     "server_id": "40",
     "server_name": "TechnoMagic #1"
   },
-  "99044_40": {
-    "id": "99044",
-    "name": "Soborok1234",
-    "group": 101,
-    "group_name": "Младший модер",
-    "server_id": "40",
-    "server_name": "TechnoMagic #1"
-  },
   "99811_40": {
     "id": "99811",
     "name": "royale82",
@@ -759,19 +751,19 @@
     "server_id": "21",
     "server_name": "OneBlock #1"
   },
-  "86130_21": {
-    "id": "86130",
-    "name": "4RAJ",
+  "97625_21": {
+    "id": "97625",
+    "name": "WolaNnn",
     "group": 104,
     "group_name": "Младший админ",
     "server_id": "21",
     "server_name": "OneBlock #1"
   },
-  "97625_21": {
-    "id": "97625",
-    "name": "WolaNnn",
-    "group": 103,
-    "group_name": "Старший модератор",
+  "86130_21": {
+    "id": "86130",
+    "name": "4RAJ",
+    "group": 104,
+    "group_name": "Младший админ",
     "server_id": "21",
     "server_name": "OneBlock #1"
   },
@@ -1220,6 +1212,14 @@
     "name": "Matrix_Create",
     "group": 103,
     "group_name": "Старший модератор",
+    "server_id": "44",
+    "server_name": "Create #1"
+  },
+  "100254_44": {
+    "id": "100254",
+    "name": "kiborg_ubiica143",
+    "group": 100,
+    "group_name": "Хелпер",
     "server_id": "44",
     "server_name": "Create #1"
   },
