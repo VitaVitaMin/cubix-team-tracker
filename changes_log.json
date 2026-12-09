@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-09 16:20:16",
+    "player": "STO6",
+    "badge_type": "added",
+    "old_server": null,
+    "new_server": "MagicRPG #1",
+    "old_group_name": null,
+    "new_group_name": "Хелпер"
+  },
+  {
     "timestamp": "2026-12-08 05:21:38",
     "player": "Dared_Dwarf",
     "badge_type": "promoted",
