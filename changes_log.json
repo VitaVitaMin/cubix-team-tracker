@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-10 23:24:11",
+    "player": "tuuchaa",
+    "badge_type": "removed",
+    "old_server": "TechnoMagic #1",
+    "new_server": null,
+    "old_group_name": "Младший модер",
+    "new_group_name": null
+  },
+  {
     "timestamp": "2026-12-09 16:20:16",
     "player": "STO6",
     "badge_type": "added",
