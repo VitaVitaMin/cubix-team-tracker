@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-12-24 21:25:30",
+    "player": "DarkimuSSS",
+    "badge_type": "promoted",
+    "old_server": "OneBlock #1",
+    "new_server": "OneBlock #1",
+    "old_group_name": "Администратор",
+    "new_group_name": "Старший администратор"
+  },
+  {
+    "timestamp": "2026-12-24 21:25:30",
+    "player": "DarkimuSSS",
+    "badge_type": "promoted",
+    "old_server": "OneBlock-Mobile #1",
+    "new_server": "OneBlock-Mobile #1",
+    "old_group_name": "Администратор",
+    "new_group_name": "Старший администратор"
+  },
+  {
     "timestamp": "2026-12-24 16:18:44",
     "player": "Aswood",
     "badge_type": "removed",
