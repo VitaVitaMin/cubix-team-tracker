@@ -1,5 +1,68 @@
 [
   {
+    "timestamp": "2026-12-25 08:51:40",
+    "player": "Bet",
+    "badge_type": "removed",
+    "old_server": "Cobblemon #1",
+    "new_server": null,
+    "old_group_name": "Старший администратор",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-25 08:51:40",
+    "player": "AllEyesOnMe",
+    "badge_type": "removed",
+    "old_server": "Cobblemon #1",
+    "new_server": null,
+    "old_group_name": "Администратор",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-25 08:51:40",
+    "player": "6_BlackHoll_9",
+    "badge_type": "removed",
+    "old_server": "Cobblemon #1",
+    "new_server": null,
+    "old_group_name": "Старший модератор",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-25 08:51:40",
+    "player": "Archick",
+    "badge_type": "removed",
+    "old_server": "Cobblemon #1",
+    "new_server": null,
+    "old_group_name": "Администратор",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-25 08:51:40",
+    "player": "GALKINLOL",
+    "badge_type": "removed",
+    "old_server": "Cobblemon #1",
+    "new_server": null,
+    "old_group_name": "Старший администратор",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-25 08:51:40",
+    "player": "TimCixo",
+    "badge_type": "removed",
+    "old_server": "Cobblemon #1",
+    "new_server": null,
+    "old_group_name": "Администратор",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-25 08:51:40",
+    "player": "jojik23",
+    "badge_type": "removed",
+    "old_server": "Cobblemon #1",
+    "new_server": null,
+    "old_group_name": "Старший администратор",
+    "new_group_name": null
+  },
+  {
     "timestamp": "2026-12-24 21:25:30",
     "player": "DarkimuSSS",
     "badge_type": "promoted",
