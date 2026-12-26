@@ -1010,16 +1010,16 @@
   "99795_41": {
     "id": "99795",
     "name": "Dared_Dwarf",
-    "group": 101,
-    "group_name": "Младший модер",
+    "group": 102,
+    "group_name": "Модератор",
     "server_id": "41",
     "server_name": "IceAndFire #1"
   },
   "100091_41": {
     "id": "100091",
     "name": "lpen",
-    "group": 101,
-    "group_name": "Младший модер",
+    "group": 102,
+    "group_name": "Модератор",
     "server_id": "41",
     "server_name": "IceAndFire #1"
   },
