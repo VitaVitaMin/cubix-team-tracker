@@ -799,30 +799,6 @@
     "server_id": "36",
     "server_name": "Pixelmon 1.16.5 #1"
   },
-  "96570_36": {
-    "id": "96570",
-    "name": "_fufa_",
-    "group": 106,
-    "group_name": "Старший администратор",
-    "server_id": "36",
-    "server_name": "Pixelmon 1.16.5 #1"
-  },
-  "96697_36": {
-    "id": "96697",
-    "name": "Vantyzavr",
-    "group": 105,
-    "group_name": "Администратор",
-    "server_id": "36",
-    "server_name": "Pixelmon 1.16.5 #1"
-  },
-  "99015_36": {
-    "id": "99015",
-    "name": "Keksorino",
-    "group": 105,
-    "group_name": "Администратор",
-    "server_id": "36",
-    "server_name": "Pixelmon 1.16.5 #1"
-  },
   "97306_36": {
     "id": "97306",
     "name": "Eifel",
@@ -1274,6 +1250,14 @@
   "100491_46": {
     "id": "100491",
     "name": "kobra44",
+    "group": 105,
+    "group_name": "Администратор",
+    "server_id": "46",
+    "server_name": "SkyRPG 1.21.1 #1"
+  },
+  "100604_46": {
+    "id": "100604",
+    "name": "_Sora",
     "group": 105,
     "group_name": "Администратор",
     "server_id": "46",

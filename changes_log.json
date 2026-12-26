@@ -1,5 +1,41 @@
 [
   {
+    "timestamp": "2026-12-26 19:37:58",
+    "player": "_Sora",
+    "badge_type": "added",
+    "old_server": null,
+    "new_server": "SkyRPG 1.21.1 #1",
+    "old_group_name": null,
+    "new_group_name": "Администратор"
+  },
+  {
+    "timestamp": "2026-12-26 19:37:58",
+    "player": "Vantyzavr",
+    "badge_type": "removed",
+    "old_server": "Pixelmon 1.16.5 #1",
+    "new_server": null,
+    "old_group_name": "Администратор",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-26 19:37:58",
+    "player": "_fufa_",
+    "badge_type": "removed",
+    "old_server": "Pixelmon 1.16.5 #1",
+    "new_server": null,
+    "old_group_name": "Старший администратор",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-26 19:37:58",
+    "player": "Keksorino",
+    "badge_type": "removed",
+    "old_server": "Pixelmon 1.16.5 #1",
+    "new_server": null,
+    "old_group_name": "Администратор",
+    "new_group_name": null
+  },
+  {
     "timestamp": "2026-12-26 15:13:24",
     "player": "lpen",
     "badge_type": "promoted",
