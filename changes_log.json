@@ -1,5 +1,32 @@
 [
   {
+    "timestamp": "2026-12-27 22:06:38",
+    "player": "devilgirl2007",
+    "badge_type": "removed",
+    "old_server": "Industrial #1",
+    "new_server": null,
+    "old_group_name": "Строитель",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-27 22:06:38",
+    "player": "SLAVADIMA",
+    "badge_type": "removed",
+    "old_server": "Industrial #1",
+    "new_server": null,
+    "old_group_name": "Администратор",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-27 22:06:38",
+    "player": "Agression",
+    "badge_type": "removed",
+    "old_server": "SkyTech #1",
+    "new_server": null,
+    "old_group_name": "Администратор",
+    "new_group_name": null
+  },
+  {
     "timestamp": "2026-12-26 19:37:58",
     "player": "_Sora",
     "badge_type": "added",

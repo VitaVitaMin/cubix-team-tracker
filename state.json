@@ -119,14 +119,6 @@
     "server_id": "3",
     "server_name": "SkyTech #1"
   },
-  "83558_3": {
-    "id": "83558",
-    "name": "Agression",
-    "group": 105,
-    "group_name": "Администратор",
-    "server_id": "3",
-    "server_name": "SkyTech #1"
-  },
   "90257_3": {
     "id": "90257",
     "name": "Tweaky",
@@ -583,27 +575,11 @@
     "server_id": "7",
     "server_name": "Industrial #1"
   },
-  "75198_7": {
-    "id": "75198",
-    "name": "SLAVADIMA",
-    "group": 105,
-    "group_name": "Администратор",
-    "server_id": "7",
-    "server_name": "Industrial #1"
-  },
   "98967_7": {
     "id": "98967",
     "name": "Danil65",
     "group": 104,
     "group_name": "Младший админ",
-    "server_id": "7",
-    "server_name": "Industrial #1"
-  },
-  "69206_7": {
-    "id": "69206",
-    "name": "devilgirl2007",
-    "group": 99,
-    "group_name": "Строитель",
     "server_id": "7",
     "server_name": "Industrial #1"
   },
