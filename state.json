@@ -783,14 +783,6 @@
     "server_id": "36",
     "server_name": "Pixelmon 1.16.5 #1"
   },
-  "97996_36": {
-    "id": "97996",
-    "name": "hennesay",
-    "group": 102,
-    "group_name": "Модератор",
-    "server_id": "36",
-    "server_name": "Pixelmon 1.16.5 #1"
-  },
   "97654_36": {
     "id": "97654",
     "name": "RishaBlin",
@@ -850,14 +842,6 @@
   "99678_36": {
     "id": "99678",
     "name": "SoruFire",
-    "group": 99,
-    "group_name": "Строитель",
-    "server_id": "36",
-    "server_name": "Pixelmon 1.16.5 #1"
-  },
-  "97653_36": {
-    "id": "97653",
-    "name": "plodojorka",
     "group": 99,
     "group_name": "Строитель",
     "server_id": "36",
@@ -1039,11 +1023,11 @@
     "server_id": "42",
     "server_name": "OceanBlock #1"
   },
-  "98027_42": {
-    "id": "98027",
-    "name": "AKEkPPFB",
-    "group": 99,
-    "group_name": "Строитель",
+  "100685_42": {
+    "id": "100685",
+    "name": "4to_takoe",
+    "group": 100,
+    "group_name": "Хелпер",
     "server_id": "42",
     "server_name": "OceanBlock #1"
   },
@@ -1100,6 +1084,22 @@
     "name": "kiborg_ubiica143",
     "group": 100,
     "group_name": "Хелпер",
+    "server_id": "44",
+    "server_name": "Create #1"
+  },
+  "100713_44": {
+    "id": "100713",
+    "name": "_fufa_",
+    "group": 99,
+    "group_name": "Строитель",
+    "server_id": "44",
+    "server_name": "Create #1"
+  },
+  "100715_44": {
+    "id": "100715",
+    "name": "Keksorino",
+    "group": 99,
+    "group_name": "Строитель",
     "server_id": "44",
     "server_name": "Create #1"
   },

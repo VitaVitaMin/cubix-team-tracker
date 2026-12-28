@@ -1,5 +1,59 @@
 [
   {
+    "timestamp": "2026-12-28 21:03:01",
+    "player": "_fufa_",
+    "badge_type": "added",
+    "old_server": null,
+    "new_server": "Create #1",
+    "old_group_name": null,
+    "new_group_name": "Строитель"
+  },
+  {
+    "timestamp": "2026-12-28 21:03:01",
+    "player": "4to_takoe",
+    "badge_type": "added",
+    "old_server": null,
+    "new_server": "OceanBlock #1",
+    "old_group_name": null,
+    "new_group_name": "Хелпер"
+  },
+  {
+    "timestamp": "2026-12-28 21:03:01",
+    "player": "Keksorino",
+    "badge_type": "added",
+    "old_server": null,
+    "new_server": "Create #1",
+    "old_group_name": null,
+    "new_group_name": "Строитель"
+  },
+  {
+    "timestamp": "2026-12-28 21:03:01",
+    "player": "hennesay",
+    "badge_type": "removed",
+    "old_server": "Pixelmon 1.16.5 #1",
+    "new_server": null,
+    "old_group_name": "Модератор",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-28 21:03:01",
+    "player": "plodojorka",
+    "badge_type": "removed",
+    "old_server": "Pixelmon 1.16.5 #1",
+    "new_server": null,
+    "old_group_name": "Строитель",
+    "new_group_name": null
+  },
+  {
+    "timestamp": "2026-12-28 21:03:01",
+    "player": "AKEkPPFB",
+    "badge_type": "removed",
+    "old_server": "OceanBlock #1",
+    "new_server": null,
+    "old_group_name": "Строитель",
+    "new_group_name": null
+  },
+  {
     "timestamp": "2026-12-28 02:19:30",
     "player": "LastSINNER",
     "badge_type": "added",
