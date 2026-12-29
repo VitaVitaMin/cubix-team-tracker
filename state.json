@@ -239,6 +239,22 @@
     "server_id": "40",
     "server_name": "TechnoMagic #1"
   },
+  "95354_40": {
+    "id": "95354",
+    "name": "Odin1722",
+    "group": 104,
+    "group_name": "Младший админ",
+    "server_id": "40",
+    "server_name": "TechnoMagic #1"
+  },
+  "95403_40": {
+    "id": "95403",
+    "name": "dedavnutri",
+    "group": 104,
+    "group_name": "Младший админ",
+    "server_id": "40",
+    "server_name": "TechnoMagic #1"
+  },
   "89085_40": {
     "id": "89085",
     "name": "sw1sd",
@@ -247,9 +263,25 @@
     "server_id": "40",
     "server_name": "TechnoMagic #1"
   },
-  "95354_40": {
-    "id": "95354",
-    "name": "Odin1722",
+  "98558_40": {
+    "id": "98558",
+    "name": "vadyaoooo",
+    "group": 104,
+    "group_name": "Младший админ",
+    "server_id": "40",
+    "server_name": "TechnoMagic #1"
+  },
+  "97537_40": {
+    "id": "97537",
+    "name": "Metolus",
+    "group": 103,
+    "group_name": "Старший модератор",
+    "server_id": "40",
+    "server_name": "TechnoMagic #1"
+  },
+  "97545_40": {
+    "id": "97545",
+    "name": "IvanKarman",
     "group": 103,
     "group_name": "Старший модератор",
     "server_id": "40",
@@ -260,38 +292,6 @@
     "name": "JostSopl",
     "group": 103,
     "group_name": "Старший модератор",
-    "server_id": "40",
-    "server_name": "TechnoMagic #1"
-  },
-  "95403_40": {
-    "id": "95403",
-    "name": "dedavnutri",
-    "group": 103,
-    "group_name": "Старший модератор",
-    "server_id": "40",
-    "server_name": "TechnoMagic #1"
-  },
-  "98558_40": {
-    "id": "98558",
-    "name": "vadyaoooo",
-    "group": 103,
-    "group_name": "Старший модератор",
-    "server_id": "40",
-    "server_name": "TechnoMagic #1"
-  },
-  "97537_40": {
-    "id": "97537",
-    "name": "Metolus",
-    "group": 102,
-    "group_name": "Модератор",
-    "server_id": "40",
-    "server_name": "TechnoMagic #1"
-  },
-  "97545_40": {
-    "id": "97545",
-    "name": "IvanKarman",
-    "group": 102,
-    "group_name": "Модератор",
     "server_id": "40",
     "server_name": "TechnoMagic #1"
   },
