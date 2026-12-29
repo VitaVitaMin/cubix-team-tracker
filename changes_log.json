@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-29 12:17:13",
+    "player": "Desires",
+    "badge_type": "added",
+    "old_server": null,
+    "new_server": "SkyRPG 1.21.1 #1",
+    "old_group_name": null,
+    "new_group_name": "Старший администратор"
+  },
+  {
     "timestamp": "2026-12-29 03:56:20",
     "player": "Odin1722",
     "badge_type": "promoted",
