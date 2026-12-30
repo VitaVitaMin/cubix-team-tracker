@@ -775,6 +775,14 @@
     "server_id": "36",
     "server_name": "Pixelmon 1.16.5 #1"
   },
+  "100780_36": {
+    "id": "100780",
+    "name": "jojik23",
+    "group": 106,
+    "group_name": "Старший администратор",
+    "server_id": "36",
+    "server_name": "Pixelmon 1.16.5 #1"
+  },
   "97306_36": {
     "id": "97306",
     "name": "Eifel",
@@ -1130,6 +1138,14 @@
   "96340_45": {
     "id": "96340",
     "name": "Bet",
+    "group": 106,
+    "group_name": "Старший администратор",
+    "server_id": "45",
+    "server_name": "Pixelmon 1.21.1 #1"
+  },
+  "100781_45": {
+    "id": "100781",
+    "name": "jojik23",
     "group": 106,
     "group_name": "Старший администратор",
     "server_id": "45",
