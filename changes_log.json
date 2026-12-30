@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-30 01:30:15",
+    "player": "JostSopl",
+    "badge_type": "promoted",
+    "old_server": "TechnoMagic #1",
+    "new_server": "TechnoMagic #1",
+    "old_group_name": "Старший модератор",
+    "new_group_name": "Младший админ"
+  },
+  {
     "timestamp": "2026-12-29 12:17:13",
     "player": "Desires",
     "badge_type": "added",

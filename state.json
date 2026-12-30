@@ -247,6 +247,14 @@
     "server_id": "40",
     "server_name": "TechnoMagic #1"
   },
+  "94629_40": {
+    "id": "94629",
+    "name": "JostSopl",
+    "group": 104,
+    "group_name": "Младший админ",
+    "server_id": "40",
+    "server_name": "TechnoMagic #1"
+  },
   "95403_40": {
     "id": "95403",
     "name": "dedavnutri",
@@ -282,14 +290,6 @@
   "97545_40": {
     "id": "97545",
     "name": "IvanKarman",
-    "group": 103,
-    "group_name": "Старший модератор",
-    "server_id": "40",
-    "server_name": "TechnoMagic #1"
-  },
-  "94629_40": {
-    "id": "94629",
-    "name": "JostSopl",
     "group": 103,
     "group_name": "Старший модератор",
     "server_id": "40",
