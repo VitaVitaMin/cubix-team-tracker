@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2027-01-01 18:04:01",
+    "player": "kiborg_ubiica143",
+    "badge_type": "promoted",
+    "old_server": "Create #1",
+    "new_server": "Create #1",
+    "old_group_name": "Хелпер",
+    "new_group_name": "Младший модер"
+  },
+  {
     "timestamp": "2026-12-31 20:07:27",
     "player": "IIpeTeHdeHT",
     "badge_type": "added",
